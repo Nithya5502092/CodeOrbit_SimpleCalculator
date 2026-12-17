@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nithya Calc | Scientific Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="app-container">
+
+        <section class="calculator">
+
+            <header class="calculator-header">
+                <div>
+                    <p class="brand">NITHYA CALC</p>
+                    <h1>Scientific Calculator</h1>
+                </div>
+                <button id="themeToggle" class="theme-btn" aria-label="Toggle theme">☀</button>
+            </header>
+
+            <div class="display-section">
+                <div id="expression" class="expression"></div>
+                <input type="text" id="display" value="0"
+                    aria-label="Calculator display" autocomplete="off" spellcheck="false">
+                <div class="display-footer">
+                    <span id="status">READY</span>
+                    <span>DEG</span>
+                </div>
+            </div>
+
+            <div class="calculator-body">
+
+                <div class="scientific-buttons">
+                    <button data-action="sin">sin</button>
+                    <button data-action="cos">cos</button>
+                    <button data-action="tan">tan</button>
+                    <button data-action="sqrt">√</button>
+                    <button data-action="square">x²</button>
+                    <button data-action="power">xʸ</button>
+                    <button data-action="log">log</button>
+                    <button data-action="ln">ln</button>
+                    <button data-action="pi">π</button>
+                    <button data-action="open">(</button>
+                    <button data-action="close">)</button>
+                    <button data-action="factorial">n!</button>
+                </div>
+
+                <div class="buttons">
+                    <button data-action="clear" class="clear-btn">AC</button>
+                    <button data-action="delete" class="delete-btn">DEL</button>
+                    <button data-action="percent">%</button>
+                    <button data-action="operator" data-value="/">÷</button>
+
+                    <button data-value="7">7</button>
+                    <button data-value="8">8</button>
+                    <button data-value="9">9</button>
+                    <button data-action="operator" data-value="*" class="operator">×</button>
+
+                    <button data-value="4">4</button>
+                    <button data-value="5">5</button>
+                    <button data-value="6">6</button>
+                    <button data-action="operator" data-value="-" class="operator">−</button>
+
+                    <button data-value="1">1</button>
+                    <button data-value="2">2</button>
+                    <button data-value="3">3</button>
+                    <button data-action="operator" data-value="+" class="operator">+</button>
+
+                    <button data-action="sign">±</button>
+                    <button data-value="0">0</button>
+                    <button data-action="decimal">.</button>
+                    <button data-action="calculate" class="equals-btn">=</button>
+                </div>
+
+                <section class="history-section">
+                    <div class="history-heading">
+                        <h2>Calculation History</h2>
+                        <button id="clearHistory">Clear</button>
+                    </div>
+                    <ul id="historyList">
+                        <li class="empty-history">Your calculations will appear here.</li>
+                    </ul>
+                </section>
+
+            </div>
+
+            <footer class="calculator-footer">
+                <span>Keyboard supported</span>
+                <span>Nithya Calc v2.0</span>
+            </footer>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
