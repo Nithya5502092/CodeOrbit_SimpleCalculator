@@ -43,4 +43,4 @@ Developed as part of the CodeOrbit Tech Web Development Internship.
 
 ## Author
 
-Nithya
+Nithya Sri
